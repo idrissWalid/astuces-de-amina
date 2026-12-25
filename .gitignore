@@ -1,0 +1,6 @@
+# Rien de secret ici
+*.jks
+*.pem
+*.keystore
+mot-de-passe*
+cles*/
