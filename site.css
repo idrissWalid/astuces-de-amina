@@ -115,12 +115,18 @@ body.fondc{background:#FFF0D2}
 .li em{-webkit-flex:1;flex:1;font-style:normal}
 .li small{display:block;font-size:14px;color:#5A5678}
 .li svg{width:24px;height:24px;margin-left:8px;-webkit-flex:none;flex:none}
+.li b svg{width:24px;height:24px;margin:9px}
+.li.ouvert>span>svg{-webkit-transform:rotate(90deg);transform:rotate(90deg)}
+.lecs{padding-left:21px}
+.lecs .li b{width:34px;height:34px;font-size:16px;line-height:34px}
+.lecs .li[disabled] b{line-height:30px}
 .li.fini b{background:#007A38;color:#fff}
-.li.fini svg{color:#007A38}
+.li.fini>span>svg{color:#007A38}
 .li.cours b,.li.neuf b{background:#23204F;color:#fff}
 .li.revoir b{background:#FCD116;color:#23204F}
 .li[disabled]{color:#5A5678}
 .li[disabled] b{background:none;border:2px solid #E9D9B4;line-height:38px}
+.li[disabled] b svg{margin:7px}
 .tete{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
 .tete .fiole{width:55px;height:77px;margin-right:13px;-webkit-flex:none;flex:none}
 .tete>div{-webkit-flex:1;flex:1}
@@ -260,7 +266,7 @@ body.nuit.fondc{background:#2A1E54}
 .nuit .li b{border-radius:13px;background:#2A1E54}
 .nuit .li small{color:#C0B4E0}
 .nuit .li.fini b{background:#35C978;color:#0E1F17}
-.nuit .li.fini svg{color:#5EDB95}
+.nuit .li.fini>span>svg{color:#5EDB95}
 .nuit .li.cours b,.nuit .li.neuf b{background:#5A3DB4;color:#fff}
 .nuit .li.revoir b{background:#FCD116;color:#23204F}
 .nuit .li[disabled]{color:#C0B4E0}
